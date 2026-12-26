@@ -2,8 +2,8 @@
 
 A web app to add, view and delete expenses and see totals by category. Built with Python, Flask and SQLite.
 
-Live: <add your link>
-Demo video: <add your link>
+Live: <https://expense-tracker-4vxf.onrender.com/>
+Demo video: <https://drive.google.com/file/d/1hzdlMejyycMB7ffkqQkd3evTcUnMxJGK/view?usp=sharing>
 
 ## Setup
     pip install -r requirements.txt
